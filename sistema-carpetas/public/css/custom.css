@@ -1,0 +1,58 @@
+/* Variables CSS para facilitar la gestión de colores */
+:root {
+    --primary-color: #114c5f; /* Tu color principal */
+    --primary-color-dark: #0a333f; /* Un tono más oscuro para hover/active */
+    --primary-color-light: #e0f2f7; /* Un tono más claro para fondos sutiles */
+    --danger-color: #be123c; /* Tu color de urgencia/peligro */
+    --success-color: #28a745; /* Mantener el verde estándar para éxito, o cambiar si se desea */
+}
+
+/* Barra de Navegación (Navbar) */
+/* Asumiendo que tu navbar usa clases como .navbar-dark y .bg-dark o .bg-primary */
+.navbar-dark.bg-dark,
+.navbar-dark.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .nav-link {
+    color: #ffffff !important; /* Texto blanco para contraste */
+}
+
+.navbar-dark .nav-link:hover {
+    color: var(--primary-color-light) !important; /* Un ligero cambio al pasar el ratón */
+}
+
+/* Botones Primarios */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-color-dark);
+    border-color: var(--primary-color-dark);
+}
+
+/* Alertas de Éxito (para que coincidan con el tema si se desea) */
+.alert-success {
+    background-color: var(--primary-color-light); /* Fondo claro con el color principal */
+    border-color: var(--primary-color);
+    color: var(--primary-color-dark); /* Texto oscuro del color principal */
+}
+
+/* Badge "Disponible" en la búsqueda de carpetas */
+.badge[style*="background-color: #114c5f;"] {
+    background-color: var(--primary-color) !important;
+}
+
+/* Título de carpeta en la búsqueda */
+h6[style*="color: #114c5f;"] {
+    color: var(--primary-color) !important;
+}
+
+/* Borde izquierdo en la búsqueda de carpetas */
+.alert[style*="border-left: 5px solid #114c5f;"] {
+    border-left-color: var(--primary-color) !important;
+}
